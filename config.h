@@ -160,6 +160,7 @@ static const Key keys[] = {
     {MODKEY, XK_y, togglesmartgaps, {0}},
     {MODKEY, XK_u, incnmaster, {.i = +1}},
     {MODKEY, XK_i, incnmaster, {.i = -1}},
+    {MODKEY | ShiftMask, XK_i, spawn, {.v = (const char *[]){"halloy", NULL}}},
     {MODKEY, XK_o, spawn, {.v = (const char *[]){TERMINAL, "-t", "lf", "-e", "lfub", NULL}}},
     {MODKEY, XK_p, spawn, {.v = (const char *[]){BROWSER, "--private-window", NULL}}},
     {MODKEY | ShiftMask, XK_p, spawn, {.v = (const char *[]){"mpc", "toggle", NULL}}},
